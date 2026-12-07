@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none">
+  <!-- Sombra suave de base -->
+  <ellipse cx="120" cy="176" rx="74" ry="8" fill="#EAD4DC" opacity="0.65"/>
+  <!-- Lazos superiores -->
+  <rect x="82" y="22" width="40" height="30" rx="15" fill="#F9DFB6"/>
+  <rect x="118" y="22" width="40" height="30" rx="15" fill="#F9DFB6"/>
+  <!-- Cuerpo de la caja -->
+  <rect x="48" y="64" width="144" height="108" rx="6" fill="#D894AC"/>
+  <!-- Tapa superior -->
+  <rect x="40" y="48" width="160" height="28" rx="4" fill="#A42F59"/>
+  <!-- Cinta vertical satinada -->
+  <rect x="109" y="48" width="22" height="124" fill="#F9DFB6"/>
+  <!-- Nudo central -->
+  <rect x="106" y="40" width="28" height="14" rx="5" fill="#F3CF98"/>
+</svg>

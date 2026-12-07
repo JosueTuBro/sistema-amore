@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" width="420" height="280">
+  <rect width="420" height="280" rx="16" fill="#F4FBF7" stroke="#2E7D32" stroke-width="2"/>
+  <text x="210" y="42" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1B5E20" text-anchor="middle">COMPROBANTE DE TRANSFERENCIA QR</text>
+  <line x1="35" y1="58" x2="385" y2="58" stroke="#A5D6A7" stroke-width="1.5"/>
+  <text x="45" y="95" font-family="Arial, sans-serif" font-size="13" fill="#333">Destino: Amore Detalles Personalizados</text>
+  <text x="45" y="125" font-family="Arial, sans-serif" font-size="13" fill="#333">Glosa: Reserva Pedido Personalizado Amore</text>
+  <text x="45" y="155" font-family="Arial, sans-serif" font-size="13" fill="#333">Moneda: Bolivianos (Bs)</text>
+  <text x="45" y="185" font-family="Arial, sans-serif" font-size="13" fill="#333">Estado Bancario: TRANSACCIÓN EXITOSA</text>
+  <rect x="45" y="210" width="330" height="42" rx="8" fill="#E8F5E9"/>
+  <text x="210" y="236" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2E7D32" text-anchor="middle">Verificado en Plataforma Web Amore</text>
+</svg>

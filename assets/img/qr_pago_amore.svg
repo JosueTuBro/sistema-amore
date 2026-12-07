@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" width="320" height="360">
+  <rect width="320" height="360" rx="20" fill="#FFF9FA" stroke="#C94A6A" stroke-width="3"/>
+  <text x="160" y="36" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#6D2932" text-anchor="middle">PAGO SIMPLE QR — AMORE</text>
+  <rect x="50" y="54" width="220" height="220" rx="12" fill="#FFFFFF" stroke="#E6C8D0" stroke-width="2"/>
+  <rect x="70" y="74" width="54" height="54" fill="none" stroke="#2D1B22" stroke-width="8"/>
+  <rect x="86" y="90" width="22" height="22" fill="#C94A6A"/>
+  <rect x="196" y="74" width="54" height="54" fill="none" stroke="#2D1B22" stroke-width="8"/>
+  <rect x="212" y="90" width="22" height="22" fill="#C94A6A"/>
+  <rect x="70" y="200" width="54" height="54" fill="none" stroke="#2D1B22" stroke-width="8"/>
+  <rect x="86" y="216" width="22" height="22" fill="#C94A6A"/>
+  <path d="M140 80h16v16h-16zM168 96h16v16h-16zM140 124h32v16h-32zM76 146h24v16h-24zM116 156h28v24h-28zM160 150h24v24h-24zM200 146h44v16h-44zM146 196h20v20h-20zM182 212h30v18h-30zM222 186h24v48h-24zM146 234h56v18h-56z" fill="#2D1B22"/>
+  <text x="160" y="302" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2D1B22" text-anchor="middle">Banco Unión / BNB / Mercantil SCZ</text>
+  <text x="160" y="324" font-family="Arial, sans-serif" font-size="12" fill="#6E5660" text-anchor="middle">Titular: Valentina Suárez Roca (Amore)</text>
+  <text x="160" y="344" font-family="Arial, sans-serif" font-size="11" fill="#C94A6A" text-anchor="middle">Reserva mínima con el 50% del total</text>
+</svg>

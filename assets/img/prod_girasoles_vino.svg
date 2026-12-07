@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="600" height="440">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF8E1"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="440" rx="24" fill="url(#g)"/>
+  <circle cx="490" cy="80" r="110" fill="#D49B27" opacity="0.10"/>
+  <circle cx="110" cy="360" r="130" fill="#D49B27" opacity="0.08"/>
+  <rect x="195" y="65" width="210" height="190" rx="95" fill="#FFFFFF" stroke="#D49B27" stroke-width="3" opacity="0.95"/>
+  <text x="300" y="182" font-size="88" text-anchor="middle">🌻</text>
+  <rect x="170" y="280" width="260" height="34" rx="17" fill="#D49B27"/>
+  <text x="300" y="303" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">GIRASOLES & VINO</text>
+  <text x="300" y="346" font-family="Arial, sans-serif" font-size="16" fill="#5D4037" text-anchor="middle">Caja Rústica Grabada</text>
+  <text x="300" y="388" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#D49B27" text-anchor="middle">Amore • Detalles Personalizados</text>
+</svg>
